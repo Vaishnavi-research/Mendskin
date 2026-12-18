@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153b36">
+  <meta name="description" content="Model-predicted conductivity and hardening results for the MendSkin hydrogel formulations, with planned experimental next steps.">
+  <title>Validation | MendSkin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topline"><div class="shell topline-inner"><span>CONRAD CHALLENGE <strong>2026–27</strong></span><span class="topline-note">STUDENT RESEARCH PROJECT</span></div></div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="MendSkin home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>mend<span class="wordmark-accent">skin</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation" data-nav>
+        <a href="index.html">Problem</a><a href="prototype.html">Prototype</a><a href="business.html">Business</a><a href="validation.html" aria-current="page">Validation</a><a href="student-profile.html">Student</a>
+      </nav>
+      <a class="header-cta" href="#results">View key results <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section results-section" id="results">
+      <div class="shell">
+        <h1 class="result-title">S8 / Iron + graphene</h1>
+        <ul class="selection-points">
+          <li>Highest predicted conductivity among the eight candidates: <strong>0.430 S/m.</strong></li>
+          <li>Highest predicted plateau gel strength: <strong>5.38 kPa.</strong></li>
+          <li>Other formulations did not match S8’s predicted conductivity and strength together; its t95 is <strong>11.0 min</strong> versus <strong>17.5 min</strong> for base gel S1.</li>
+        </ul>
+        <div class="result-grid">
+          <article class="result-card result-card-featured"><strong>0.430 <small>S/m</small></strong><p>Predicted electrical conductivity</p></article>
+          <article class="result-card"><strong>11.0 <small>min</small></strong><p>Time to 95% of plateau stiffness (t95)</p></article>
+          <article class="result-card"><strong>5.38 <small>kPa</small></strong><p>Predicted plateau gel strength (G′)</p></article>
+          <article class="result-card"><strong>3.0 <small>min</small></strong><p>Predicted gel point</p></article>
+        </div>
+        <p class="formulation-key"><strong>Formulation key:</strong> S1 = base gel; S2 = base + silver ink; S3 = base + graphite; S4 = base + graphene; S5 = base + iron slurry; S6 = base + iron slurry + silver ink; S7 = base + iron slurry + graphite; S8 = base + iron slurry + graphene.</p>
+        <div class="result-lead comparison-lead"><h2>S1 vs S8</h2></div>
+        <figure class="comparison-graph" aria-label="Graph comparing the model outputs of S1 base gel and S8 iron plus graphene">
+          <div class="graph-metric">
+            <span class="graph-metric-name">Conductivity (S/m)</span>
+            <div class="graph-row"><span>S1</span><div class="graph-track"><span class="graph-bar graph-bar-s1" style="width:34.7%"></span></div><strong>0.149</strong></div>
+            <div class="graph-row"><span>S8</span><div class="graph-track"><span class="graph-bar graph-bar-s8" style="width:100%"></span></div><strong>0.430</strong></div>
+          </div>
+          <div class="graph-metric">
+            <span class="graph-metric-name">Hardening time (min)</span>
+            <div class="graph-row"><span>S1</span><div class="graph-track"><span class="graph-bar graph-bar-s1" style="width:100%"></span></div><strong>17.5</strong></div>
+            <div class="graph-row"><span>S8</span><div class="graph-track"><span class="graph-bar graph-bar-s8" style="width:62.9%"></span></div><strong>11.0</strong></div>
+          </div>
+          <div class="graph-metric">
+            <span class="graph-metric-name">Plateau G′ (kPa)</span>
+            <div class="graph-row"><span>S1</span><div class="graph-track"><span class="graph-bar graph-bar-s1" style="width:55.8%"></span></div><strong>3.00</strong></div>
+            <div class="graph-row"><span>S8</span><div class="graph-track"><span class="graph-bar graph-bar-s8" style="width:100%"></span></div><strong>5.38</strong></div>
+          </div>
+          <figcaption>Bars are scaled within each metric; lower hardening time means faster setting.</figcaption>
+        </figure>
+        <div class="comparison-card">
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead><tr><th>Model output</th><th>S1 / Base gel</th><th>S8 / Iron + graphene</th></tr></thead>
+              <tbody>
+                <tr><td>Conductivity (S/m)</td><td>0.149</td><td><strong>0.430</strong></td></tr>
+                <tr><td>Hardening time (min)</td><td>17.5</td><td><strong>11.0</strong></td></tr>
+                <tr><td>Plateau G′ (kPa)</td><td>3.00</td><td><strong>5.38</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="source-note"><em>Source: Project research report. All values are model outputs.</em></p>
+      </div>
+    </section>
+
+    <section class="future-section">
+      <div class="shell">
+        <div class="section-heading">
+          <div><h2>From prediction to experiment.</h2></div>
+        </div>
+        <div class="future-grid">
+          <article><span>01</span><h3>Fabricate</h3><p>Prepare S8 and measure its actual conductivity and hardening.</p></article>
+          <article><span>02</span><h3>Optimize</h3><p>Test filler concentrations and evaluate iron-ion release.</p></article>
+          <article><span>03</span><h3>Validate</h3><p>Test electrical recovery after damage in PDMS microchannels.</p></article>
+        </div>
+        <p class="future-disclaimer"><em>Cut-and-heal recovery, durability and skin compatibility remain untested.</em></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main"><a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>mend<span class="wordmark-accent">skin</span></span></a><p>AI tools used: Claude assisted with page planning, site design, and development.</p></div>
+  </footer>
+</body>
+</html>

@@ -3,558 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b25">
-  <meta name="description" content="MendSkin is a student research concept testing whether hydrogel-filled microchannels could restore electrical output in flexible sensors after damage.">
-  <title>MendSkin | Testing a repair layer for flexible sensors</title>
+  <meta name="theme-color" content="#153b36">
+  <meta name="description" content="The problem of damaged conductive pathways in flexible electronic skin and the research applications where reliable connections matter.">
+  <title>The Problem | MendSkin</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="topline">
-    <div class="shell topline-inner">
-      <span>CONRAD CHALLENGE <strong>2026–27</strong></span>
-      <span class="topline-divider" aria-hidden="true"></span>
-      <span class="topline-category">HEALTH &amp; NUTRITION</span>
-      <span class="topline-note">STUDENT RESEARCH PROJECT <span class="status-dot" aria-hidden="true"></span></span>
-    </div>
-  </div>
-
+  <div class="topline"><div class="shell topline-inner"><span>CONRAD CHALLENGE <strong>2026–27</strong></span><span class="topline-note">STUDENT RESEARCH PROJECT</span></div></div>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#home" aria-label="MendSkin home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>mend<span class="wordmark-accent">skin</span></span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#challenge">Problem</a>
-        <a href="#design">Design</a>
-        <a href="#evidence">Evidence</a>
-        <a href="#business">Business case</a>
-        <a href="#roadmap">Validation</a>
+      <a class="wordmark" href="index.html" aria-label="MendSkin home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>mend<span class="wordmark-accent">skin</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation" data-nav>
+        <a href="index.html" aria-current="page">Problem</a><a href="prototype.html">Prototype</a><a href="business.html">Business</a><a href="validation.html">Validation</a><a href="student-profile.html">Student</a>
       </nav>
-      <a class="header-cta" href="#business">Business case <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="prototype.html">See the project <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="home">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="shell hero-layout">
+    <section class="page-hero problem-hero" aria-labelledby="problem-title">
+      <div class="shell hero-split">
         <div class="hero-copy">
-          <h1>Could hydrogel channels<br><em>help a damaged sensor?</em></h1>
-          <p class="hero-deck">MendSkin is testing a simple idea: place a conductive gel in branching channels beside a flexible sensor trace, then measure what happens to the signal after a controlled cut. It is an early research concept—not a proven repair.</p>
-          <div class="hero-actions">
-            <a class="button button-lime" href="#design">Explore the design <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#business">See the venture questions <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-meta">
-            <span class="meta-icon" aria-hidden="true">01</span>
-            <p><a class="researcher-profile-link" href="researcher.html"><strong>Avyakt Agarwal</strong></a><br>Student research project · India<br><a class="researcher-profile-link" href="researcher.html">Meet the researcher <span aria-hidden="true">↗</span></a></p>
-          </div>
+          <h1 id="problem-title">THE PROBLEM</h1>
+          <p class="hero-lede">Electronic skin is designed to bend, stretch and detect touch. But repeated movement and mechanical stress can damage its conductive pathways, interrupting the electrical signals it relies on.</p>
         </div>
-
-        <div class="hero-visual">
-          <div class="hero-photo">
-            <img src="assets/sensor-prototype-1080.jpg"
-              srcset="assets/sensor-prototype-640.jpg 640w, assets/sensor-prototype-1080.jpg 1080w"
-              sizes="(max-width: 760px) calc(100vw - 66px), 465px"
-              fetchpriority="high" decoding="async"
-              alt="Early transparent microchannel test piece being filled during a MendSkin prototype session">
-            <div class="photo-shade"></div>
-            <span class="photo-index"><span>EARLY CHANNEL-FILLING STUDY</span></span>
-          </div>
-          <div class="hero-float-card">
-            <span class="float-label"><span class="status-dot" aria-hidden="true"></span> DESIGN QUESTION</span>
-            <p>Could gel bridge<br>a damaged<br><em>trace?</em></p>
-            <span class="float-rule" aria-hidden="true"></span>
-            <span class="float-foot">The question MendSkin will test</span>
-          </div>
-          <span class="hero-coordinate coordinate-one" aria-hidden="true">S8 FORMULATION<br>IRON + GRAPHENE</span>
-        </div>
-      </div>
-      <div class="shell hero-bottom">
-        <span>FLEXIBLE SENSORS <b>·</b> CONDUCTIVE HYDROGELS <b>·</b> MICROCHANNELS</span>
-        <a href="#challenge">START WITH THE PROBLEM <span aria-hidden="true">↓</span></a>
+        <figure class="hero-photo">
+          <img src="assets/problem-flexible-sensor.png" alt="Flexible electronic sensor patch placed across a hand">
+        </figure>
       </div>
     </section>
 
-    <section class="signal-strip" aria-label="Project focus">
-      <div class="shell signal-strip-inner">
-        <span class="strip-label">PROJECT FOCUS</span>
-        <span>Sensor trace failure</span>
-        <span class="strip-cross" aria-hidden="true">✳</span>
-        <span>Channelled hydrogel design</span>
-        <span class="strip-cross" aria-hidden="true">✳</span>
-        <span>Research + customer validation</span>
-        <span class="strip-end">01 — 06</span>
+    <section class="section problem-statement-section" id="problem-statement" aria-labelledby="statement-title">
+      <div class="shell statement-layout">
+        <figure class="statement-photo">
+          <img src="assets/problem-prosthetic-touch.png" alt="A human hand reaching toward a prosthetic hand" loading="lazy">
+        </figure>
+        <div class="statement-copy">
+          <h2 id="statement-title"><em>Problem Statement</em></h2>
+          <p class="section-intro">In flexible sensors used in prosthetics, wearable devices and soft robots, cracks in conductive pathways can interrupt signal transmission. Although the surrounding material may remain flexible, the sensor can lose its ability to detect and communicate changes.</p>
+          <p class="supporting-copy">Repairing or replacing damaged sensing layers can also require additional materials, time and engineering effort.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section challenge-section" id="challenge">
+    <section class="section application-section" aria-labelledby="applications-title">
       <div class="shell">
-        <div class="section-heading heading-split">
-          <div>
-            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> THE PROBLEM</p>
-            <h2>A cracked trace can<br><em>cut off the signal.</em></h2>
-          </div>
-          <p class="section-intro">Flexible sensors are used in research on wearables, prosthetics and soft robotics. When a conductive trace cracks, the sensor can lose its electrical path even if the rest of the device is intact.</p>
+        <div class="section-heading">
+          <div><h2 id="applications-title">Where is it used?</h2></div>
         </div>
-
-        <div class="challenge-grid">
-          <article class="challenge-card problem-card">
-            <span class="card-kicker">THE PROBLEM <span>01</span></span>
-            <div class="break-diagram" aria-hidden="true">
-              <span class="trace trace-left"><i class="trace-signal"></i></span>
-              <span class="trace trace-right"><i class="trace-signal"></i></span>
-              <span class="break-spark">×</span>
-            </div>
-            <h3>One crack can break the circuit.</h3>
-            <p>Repeated bending or a tear can open a conductive trace. The sensor may then give an incomplete reading or stop reporting.</p>
+        <div class="image-card-grid">
+          <article class="image-card">
+            <img src="assets/internet-prosthetic-hand.jpg" alt="A 3D-printed prosthetic hand displayed for research and development" loading="lazy">
+            <div class="image-card-copy"><span>01</span><h3>PROSTHETICS</h3><p>Sensors can detect touch or pressure to help relay feedback from a prosthetic hand.</p><a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg" target="_blank" rel="noopener">U.S. FDA · Public domain ↗</a></div>
           </article>
-          <article class="challenge-card approach-card">
-            <span class="card-kicker">THE DESIGN QUESTION <span>02</span></span>
-            <div class="network-diagram" aria-hidden="true">
-              <span class="network-line line-a"></span>
-              <span class="network-line line-b"></span>
-              <span class="network-line line-c"></span>
-              <span class="network-node node-a"></span>
-              <span class="network-node node-b"></span>
-              <span class="network-node node-c"></span>
-              <span class="network-node node-d"></span>
-              <span class="network-node node-e"></span>
-              <span class="network-node node-f"></span>
-            </div>
-            <h3>Could hydrogel bridge the damaged trace?</h3>
-            <p>MendSkin combines branching channels with an ion-conducting hydrogel. Whether it can restore a usable sensor signal has not yet been tested.</p>
+          <article class="image-card">
+            <img src="assets/internet-wearable-cardiac-imager.webp" alt="Flexible wearable cardiac imaging equipment with stretchable electrodes" loading="lazy">
+            <div class="image-card-copy"><span>02</span><h3>WEARABLE HEALTH</h3><p>Stretchable electrodes can record heart signals while following body movement.</p><a href="https://commons.wikimedia.org/wiki/File:Design_and_characterization_of_a_wearable_cardiac_imager.webp" target="_blank" rel="noopener">Hu et al. · CC BY 4.0 ↗</a></div>
           </article>
-          <aside class="challenge-note">
-            <span class="note-symbol" aria-hidden="true">↗</span>
-            <p class="note-title">Current stage:<br>early research.</p>
-            <p>This is a design concept, not a working or medically tested product. Performance and safety still need to be measured.</p>
-            <a href="#roadmap">See what needs testing <span aria-hidden="true">→</span></a>
-          </aside>
+          <article class="image-card">
+            <img src="assets/internet-soft-robot-ego.png" alt="A soft humanoid robot designed with compliant, flexible parts" loading="lazy">
+            <div class="image-card-copy"><span>03</span><h3>SOFT ROBOTICS</h3><p>Flexible sensors can detect bending and contact as soft robots move.</p><a href="https://commons.wikimedia.org/wiki/File:EGO.png" target="_blank" rel="noopener">University of Pisa · CC BY-SA 4.0 ↗</a></div>
+          </article>
         </div>
+        <p class="applications-note">Flexible sensors are being explored across several fields, where maintaining electrical connections during movement is important.</p>
       </div>
     </section>
 
-    <section class="section design-section" id="design">
+    <section class="section purpose-section" aria-labelledby="purpose-title">
       <div class="shell">
-        <div class="section-heading heading-split design-heading">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> THE DESIGN</p>
-            <h2>Channels could bring<br><em>conductive gel to a break.</em></h2>
-          </div>
-          <p class="section-intro">The concept pairs a flexible carrier and branching channels with a PVA–borax–glycerol hydrogel. Iron and graphene are being explored as fillers. The channel-and-gel combination has not yet been shown to restore a sensor signal.</p>
+        <div class="section-heading">
         </div>
-
-        <div class="design-feature">
-          <figure class="design-photo">
-            <img src="assets/microchannel-mold-1080.jpg"
-              srcset="assets/microchannel-mold-640.jpg 640w, assets/microchannel-mold-1080.jpg 1080w"
-              sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) 43vw, 480px"
-              loading="lazy" decoding="async"
-              alt="Transparent test piece with branching blue channels, used to explore a vascular-inspired layout">
-            <figcaption><span>PROTOTYPE STUDY / 01</span><span>Branching channel layout</span></figcaption>
-          </figure>
-          <div class="design-copy">
-            <p class="small-caps">DESIGN COMPONENTS</p>
-            <h3>A repair idea, not a result.</h3>
-            <ol class="component-list">
-              <li>
-                <span class="component-number">01</span>
-                <div><h4>Flexible carrier</h4><p>A soft substrate would support the channels while the sensor bends.</p></div>
-              </li>
-              <li>
-                <span class="component-number">02</span>
-                <div><h4>Branching channels</h4><p>The channels are intended to carry gel toward a damaged area. Their filling and flow still need testing.</p></div>
-              </li>
-              <li>
-                <span class="component-number">03</span>
-                <div><h4>Conductive hydrogel</h4><p>PVA and borax form reversible links. Glycerol, iron and graphene are being explored for handling and ionic conduction.</p></div>
-              </li>
-            </ol>
-            <div class="design-caveat"><span aria-hidden="true">?</span><p><strong>Research question:</strong> Can a gel-filled channel restore measurable electrical output after a controlled cut? The prototype has not answered this yet.</p></div>
-          </div>
-        </div>
-
-        <div class="mechanism-row">
-          <div class="mechanism-intro">
-            <p class="small-caps">EXPERIMENTAL PLAN</p>
-            <h3>Compare three sensor conditions.</h3>
-            <p>Use matched samples, the same cut geometry and repeated trials. Compare resistance and sensor output; do not infer recovery from the model.</p>
-          </div>
-          <div class="mechanism-step">
-            <span class="step-index">01</span>
-            <div class="step-visual step-intact" aria-hidden="true"><span></span><i></i><b class="step-signal"></b></div>
-            <h4>Intact baseline</h4>
-            <p>Record resistance and sensor output before damage.</p>
-          </div>
-          <span class="step-arrow" aria-hidden="true">→</span>
-          <div class="mechanism-step">
-            <span class="step-index">02</span>
-            <div class="step-visual step-cut" aria-hidden="true"><span></span><i></i><b class="step-signal"></b></div>
-            <h4>Cut, no gel</h4>
-            <p>Use a damaged sample as the comparison control.</p>
-          </div>
-          <span class="step-arrow" aria-hidden="true">→</span>
-          <div class="mechanism-step">
-            <span class="step-index">03</span>
-            <div class="step-visual step-rejoin" aria-hidden="true"><span></span><i></i><b class="step-signal"></b></div>
-            <h4>Cut, with gel</h4>
-            <p>Measure whether the signal changes after gel reaches the cut.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="evidence-section" id="evidence">
-      <div class="shell">
-        <div class="evidence-header">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> WHAT THE MODEL SAYS</p>
-            <h2>S8 model estimates:<br><em>conductivity and setting time.</em></h2>
-          </div>
-        </div>
-        <p class="evidence-lead">Eight PVA-based formulations were compared using values drawn from published literature. The model estimates that S8 (iron and graphene) has the highest conductivity and a shorter t<sub>95</sub> than the base gel. These are estimates, not laboratory measurements.</p>
-
-        <div class="metrics-grid">
-          <article class="metric-card metric-primary">
-            <span class="metric-label">PREDICTED CONDUCTIVITY <span>σ</span></span>
-            <strong>0.430</strong>
-            <span class="metric-unit">S/m <span class="metric-uncertainty">± 0.030</span></span>
-            <div class="metric-bottom"><span>S8 · iron + graphene</span><span>2.9× base gel</span></div>
+        <div class="purpose-grid">
+          <article class="purpose-card">
+            <span>01 / MISSION</span>
+            <h3>Making flexible sensing more resilient</h3>
+            <p>To develop accessible conductive hydrogel research that helps damaged flexible sensors recover their electrical pathways.</p>
           </article>
-          <article class="metric-card">
-            <span class="metric-label">PREDICTED TIME TO 95% <span>t<sub>95</sub></span></span>
-            <strong>11.0</strong>
-            <span class="metric-unit">minutes</span>
-            <div class="metric-bottom"><span>Time for G′ to reach its plateau threshold</span><span>37% shorter vs base</span></div>
+          <article class="purpose-card">
+            <span>02 / VISION</span>
+            <h3>Enabling electronic skin that lasts</h3>
+            <p>To imagine a future where e-skin and wearable technology can withstand repeated movement, damage and everyday use.</p>
           </article>
-          <article class="metric-card">
-            <span class="metric-label">PREDICTED PLATEAU STORAGE MODULUS <span>G′</span></span>
-            <strong>5.4</strong>
-            <span class="metric-unit">kPa</span>
-            <div class="metric-bottom"><span>Modelled S8 gel modulus</span><span>Not measured</span></div>
+          <article class="purpose-card">
+            <span>03 / VALUES</span>
+            <h3>Advancing research with purpose</h3>
+            <p>Advance accessibility, resilience and responsible experimentation through clear, practical and hands-on material research.</p>
           </article>
         </div>
-
-        <div class="data-panel">
-          <div class="data-panel-copy">
-            <p class="small-caps">MODEL COMPARISON / 8 FORMULATIONS</p>
-            <h3>Predictions for S8 and the base gel.</h3>
-            <p>The model estimates higher conductivity and a shorter t<sub>95</sub> for S8 than for the base formulation. Neither comparison measures a finished device.</p>
-            <div class="chart-legend"><span class="legend-swatch legend-base"></span> Base formulation <span class="legend-swatch legend-s8"></span> S8 hybrid</div>
-            <p class="chart-instruction">Each chart has its own labelled scale.</p>
-          </div>
-          <div class="chart-stack">
-            <figure class="comparison-chart">
-              <figcaption class="comparison-heading">
-                <span class="chart-index">01</span>
-                <span><strong>Electrical conductivity</strong><small>Predicted · S/m</small></span>
-                <span class="comparison-trend">Higher in model ↗</span>
-              </figcaption>
-              <div class="horizontal-chart" role="img" aria-label="Predicted electrical conductivity on a zero to 0.50 siemens per metre scale. Base formulation: 0.149 plus or minus 0.012. S8 iron and graphene: 0.430 plus or minus 0.030. These are model outputs, not experimental measurements.">
-                <div class="chart-row">
-                  <span class="chart-series-name">Base</span>
-                  <div class="chart-track">
-                    <span class="chart-track-grid"></span>
-                    <span class="chart-fill chart-base-fill" style="--bar-value:29.8%"></span>
-                    <span class="chart-whisker" style="--whisker-start:27.4%;--whisker-width:4.8%"></span>
-                  </div>
-                  <strong class="chart-value">0.149 <small>± 0.012</small></strong>
-                </div>
-                <div class="chart-row">
-                  <span class="chart-series-name">S8 · Fe + graphene</span>
-                  <div class="chart-track">
-                    <span class="chart-track-grid"></span>
-                    <span class="chart-fill chart-s8-fill" style="--bar-value:86%"></span>
-                    <span class="chart-whisker" style="--whisker-start:80%;--whisker-width:12%"></span>
-                  </div>
-                  <strong class="chart-value">0.430 <small>± 0.030</small></strong>
-                </div>
-                <div class="chart-axis-labels" aria-hidden="true"><span>0</span><span>0.25</span><span>0.50 S/m</span></div>
-              </div>
-            </figure>
-
-            <figure class="comparison-chart comparison-chart-time">
-              <figcaption class="comparison-heading">
-                <span class="chart-index">02</span>
-                <span><strong>Time to 95% of plateau G′</strong><small>Predicted · minutes</small></span>
-                <span class="comparison-trend trend-shorter">Shorter in model ↓</span>
-              </figcaption>
-              <div class="horizontal-chart" role="img" aria-label="Predicted time to reach 95 percent of plateau storage modulus, on a zero to 20 minute scale. Base formulation: 17.5 minutes. S8 iron and graphene: 11.0 minutes. These are model outputs, not experimental measurements.">
-                <div class="chart-row">
-                  <span class="chart-series-name">Base</span>
-                  <div class="chart-track">
-                    <span class="chart-track-grid"></span>
-                    <span class="chart-fill chart-base-fill" style="--bar-value:87.5%"></span>
-                  </div>
-                  <strong class="chart-value">17.5 <small>min</small></strong>
-                </div>
-                <div class="chart-row">
-                  <span class="chart-series-name">S8 · Fe + graphene</span>
-                  <div class="chart-track">
-                    <span class="chart-track-grid"></span>
-                    <span class="chart-fill chart-s8-fill" style="--bar-value:55%"></span>
-                  </div>
-                  <strong class="chart-value">11.0 <small>min</small></strong>
-                </div>
-                <div class="chart-axis-labels" aria-hidden="true"><span>0</span><span>10</span><span>20 min</span></div>
-              </div>
-            </figure>
-          </div>
-        </div>
-        <p class="data-footnote"><span aria-hidden="true">※</span> These model outputs describe estimated gel properties, not a finished sensor or post-cut recovery. The conductivity whiskers show modelled variation, not experimental error bars. The project paper should be cited alongside the literature inputs in any submitted research report.</p>
-
-        <details class="method-note">
-          <summary><span>How did we get these numbers?</span><span class="method-toggle" aria-hidden="true">+</span></summary>
-          <div class="method-body">
-            <p>The project paper compares eight formulations using literature-informed models. Conductivity is estimated for 20 × 10 × 2 mm test strips with a two-probe geometry; hardening is modelled from a rheology time sweep at 25 °C. Here, t<sub>95</sub> means the predicted time for storage modulus G′ to first reach 95% of its plateau.</p>
-            <p>The reported spread represents modelled variation—not repeat laboratory measurements. These estimates do not establish cut-recovery, sensor durability, or skin safety.</p>
-          </div>
-        </details>
-
-        <div class="field-notes">
-          <div class="field-notes-heading">
-            <p class="small-caps">FIELD NOTES / MATERIALS SCIENCE</p>
-            <h3>How to read the model results.</h3>
-          </div>
-          <article class="field-note">
-            <span class="field-note-index">01 / THE 95% MARK</span>
-            <h4>What does t<sub>95</sub> measure?</h4>
-            <p>It is the modelled time for storage modulus G′ to reach 95% of its plateau—not a healing time or a clinical result.</p>
-          </article>
-          <article class="field-note">
-            <span class="field-note-index">02 / IONS IN MOTION</span>
-            <h4>Ions carry charge through the gel.</h4>
-            <p>In this gel, charge is carried mainly by mobile ions—not electrons flowing through a metallic trace.</p>
-          </article>
-          <article class="field-note">
-            <span class="field-note-index">03 / A TRADE-OFF TO TEST</span>
-            <h4>Faster setting is not always better.</h4>
-            <p>A shorter predicted t<sub>95</sub> means a quicker set, but may leave less time for handling and channel filling. Bench tests are needed.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section media-section" id="lab">
-      <div class="shell">
-        <div class="section-heading heading-split">
-          <div>
-            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> WORK SO FAR</p>
-              <h2>Formulation and channel-layout work.</h2>
-          </div>
-          <p class="section-intro">These photos show weighing, mixing and channel-layout work. They document preparation; they are not evidence of conductivity or cut-recovery performance.</p>
-        </div>
-
-        <div class="media-grid">
-          <figure class="media-photo media-large">
-            <img src="assets/hydrogel-formulation-720.jpg"
-              srcset="assets/hydrogel-formulation-720.jpg 720w, assets/hydrogel-formulation-1440.jpg 1440w, assets/hydrogel-formulation-2400.jpg 2400w"
-              sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) 44vw, 500px"
-              loading="lazy" decoding="async"
-              alt="A pink hydrogel mixture being prepared in a laboratory beaker">
-            <figcaption><span>01 / FORMULATION</span><span>Hydrogel preparation</span></figcaption>
-          </figure>
-          <figure class="media-photo">
-            <img src="assets/iron-graphene-gel-720.jpg"
-              srcset="assets/iron-graphene-gel-720.jpg 720w, assets/iron-graphene-gel-1440.jpg 1440w, assets/iron-graphene-gel-2400.jpg 2400w"
-              sizes="(max-width: 760px) 46vw, (max-width: 1000px) 28vw, 350px"
-              loading="lazy" decoding="async"
-              alt="Dark iron and graphene hydrogel mixture in a small dish">
-            <figcaption><span>02 / MIXING</span><span>Iron–graphene candidate</span></figcaption>
-          </figure>
-          <figure class="media-photo">
-            <img src="assets/material-weighing-720.jpg"
-              srcset="assets/material-weighing-720.jpg 720w, assets/material-weighing-1440.jpg 1440w, assets/material-weighing-2400.jpg 2400w"
-              sizes="(max-width: 760px) 46vw, (max-width: 1000px) 28vw, 350px"
-              loading="lazy" decoding="async"
-              alt="A measured material sample on a digital balance">
-            <figcaption><span>03 / PREPARATION</span><span>Ingredient weighing</span></figcaption>
-          </figure>
-          <figure class="media-photo">
-            <img src="assets/filler-mixing-720.jpg"
-              srcset="assets/filler-mixing-720.jpg 720w, assets/filler-mixing-1440.jpg 1440w"
-              sizes="(max-width: 760px) 46vw, (max-width: 1000px) 28vw, 350px"
-              loading="lazy" decoding="async"
-              alt="Dark material mixture being stirred in a laboratory beaker">
-            <figcaption><span>04 / MIXING</span><span>Filler dispersion</span></figcaption>
-          </figure>
-          <figure class="media-photo">
-            <img src="assets/graphite-powder.jpg"
-              loading="lazy" decoding="async"
-              alt="Graphite powder sample shown close up">
-            <figcaption><span>05 / MATERIAL REFERENCE</span><span>Graphite powder</span></figcaption>
-          </figure>
-          <figure class="media-photo">
-            <img src="assets/silver-ink-comparison.jpg"
-              loading="lazy" decoding="async"
-              alt="Silver-coloured material being mixed in a dish">
-            <figcaption><span>06 / COMPARISON</span><span>Silver-ink sample</span></figcaption>
-          </figure>
-        </div>
-        <p class="gallery-note"></p>
-
-        <div class="video-grid">
-          <article class="video-card">
-            <div class="video-frame">
-              <img src="assets/hydrogel-formulation-1440.jpg"
-                srcset="assets/hydrogel-formulation-720.jpg 720w, assets/hydrogel-formulation-1440.jpg 1440w, assets/hydrogel-formulation-2400.jpg 2400w"
-                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) 90vw, 600px"
-                loading="lazy" decoding="async"
-                alt="Pink hydrogel mixture being prepared in a laboratory beaker">
-            </div>
-            <div class="video-caption"><span></span><div><h3>Hydrogel preparation</h3><p>Hydrogel mixture being prepared for the formulation study. The t<sub>95</sub> values above are model predictions, not measurements from this image.</p></div></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section business-section" id="business">
-      <div class="shell">
-        <div class="section-heading heading-split">
-          <div>
-            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> BUSINESS CASE</p>
-            <h2>Who might need it,<br><em>if the science holds up?</em></h2>
-          </div>
-        </div>
-
-        <div class="business-grid">
-          <article class="business-card">
-            <span class="business-kicker">POTENTIAL USERS / 01</span>
-            <h3>Teams building flexible sensors</h3>
-            <p>Research labs and developers working on electronic skin or soft robotics are a possible first group to interview and involve in testing.</p>
-          </article>
-          <article class="business-card">
-            <span class="business-kicker">PROBLEM TO SOLVE / 02</span>
-            <h3>A damaged trace can mean a failed reading</h3>
-            <p>The proposed layer only matters if it helps a sensor keep working or makes repair practical. First, measure how often this failure matters to potential users.</p>
-          </article>
-          <article class="business-card">
-            <span class="business-kicker">ALTERNATIVES / 03</span>
-            <h3>Repair, replace or add a backup trace?</h3>
-            <p>Compare MendSkin with replacement, conventional repair and redundant wiring on signal recovery, thickness, setup time, reliability and total cost.</p>
-          </article>
-          <article class="business-card">
-            <span class="business-kicker">VALUE TO PROVE / 04</span>
-            <h3>Does it save replacement time or cost?</h3>
-            <p>For a real use case, compare downtime, repair effort and device life against the alternatives. No savings or performance advantage has been measured.</p>
-          </article>
-          <article class="business-card">
-            <span class="business-kicker">POSSIBLE BUSINESS MODEL / 05</span>
-            <h3>Prototype kits or design licensing</h3>
-            <p>If the material works and developers want it, a future route might be a small prototyping kit or licensing the channel design. Test user interest before choosing.</p>
-          </article>
-          <article class="business-card">
-            <span class="business-kicker">COST &amp; IMPACT / 06</span>
-            <h3>Measure cost, waste and device life</h3>
-            <p>Track material cost, fabrication time, failed samples and whether repairs extend sensor life. A waste-reduction claim would need evidence from those comparisons.</p>
-          </article>
-        </div>
-
-        <div class="business-test">
-          <div>
-            <p class="small-caps">CUSTOMER DISCOVERY</p>
-            <p>Ask sensor developers how often traces fail, what current fixes cost, what integration limits matter and what evidence would justify a pilot. Use sourced counts of suitable teams to estimate an initial market.</p>
-          </div>
-          <a class="button button-dark" href="#roadmap">See the validation plan <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="roadmap-section" id="roadmap">
-      <div class="shell roadmap-layout">
-        <div class="roadmap-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> NEXT MILESTONES</p>
-          <h2>Evidence first.<br><em>Business case next.</em></h2>
-          <p>Move from gel measurements to a controlled sensor test, then use the results and customer interviews to decide whether the idea merits further development.</p>
-          <div class="roadmap-note"><span class="note-symbol" aria-hidden="true">i</span><p>MendSkin is a research concept—not a medical device. No sensor-recovery, skin-safety or commercial-performance results are available yet.</p></div>
-        </div>
-        <ol class="roadmap-list">
-          <li>
-            <span class="roadmap-number">01</span>
-            <div>
-              <span class="roadmap-status">01 / MATERIAL CHARACTERISATION</span>
-              <h3>Check whether S8 is repeatable</h3>
-              <p>Make controlled batches and measure conductivity, setting behaviour and sample-to-sample variation.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li>
-            <span class="roadmap-number">02</span>
-            <div>
-              <span class="roadmap-status">02 / CUSTOMER DISCOVERY</span>
-              <h3>Talk to sensor developers</h3>
-              <p>Ask sensor developers about failure costs, integration constraints and the results they would need to consider a pilot.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li>
-            <span class="roadmap-number">03</span>
-            <div>
-              <span class="roadmap-status">03 / PROTOTYPE INTEGRATION</span>
-              <h3>Build the test sensor</h3>
-              <p>Integrate channels into a flexible substrate and document dimensions, filling method and electrical contacts.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li>
-            <span class="roadmap-number">04</span>
-            <div>
-              <span class="roadmap-status">04 / CONTROLLED PERFORMANCE TEST</span>
-              <h3>Compare cut and gel-filled samples</h3>
-              <p>Record resistance and sensor output for intact, cut-only and cut-plus-gel samples over repeated trials.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li>
-            <span class="roadmap-number">05</span>
-            <div>
-              <span class="roadmap-status">05 / DURABILITY &amp; SAFETY</span>
-              <h3>Check stability before any use</h3>
-              <p>Test leakage, cycling and material stability. Assess skin-contact safety before considering any human-facing application.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li>
-            <span class="roadmap-number">06</span>
-            <div>
-              <span class="roadmap-status">06 / GO-TO-MARKET DECISION</span>
-              <h3>Decide whether the idea has a customer</h3>
-              <p>Use test data, user interviews and cost estimates to decide whether to refine the prototype, change direction or stop.</p>
-            </div>
-            <span class="roadmap-arrow" aria-hidden="true">↗</span>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="closing-section">
-      <div class="shell closing-inner">
-        <div class="closing-mark" aria-hidden="true"><span></span><span></span><span></span></div>
-        <p class="eyebrow"><span class="eyebrow-line"></span> MENDSKIN / CONRAD CHALLENGE 2026–27</p>
-        <h2>Prove the signal.<br><em>Then prove the need.</em></h2>
-        <a class="button button-lime" href="#roadmap">See the milestones <span aria-hidden="true">↓</span></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-main">
-      <a class="wordmark footer-wordmark" href="#home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>mend<span class="wordmark-accent">skin</span></span>
-      </a>
-      <p>Student research project by <a href="researcher.html">Avyakt Agarwal</a><br>Conrad Challenge · Health &amp; Nutrition · 2026–27</p>
-      <a class="footer-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
-    </div>
-    <div class="shell footer-bottom">
-      <span>PROJECT STATUS</span>
-      <p>Model estimates only. Sensor recovery, commercial demand and skin-contact safety have not been established.</p>
-      <span>© 2026–27 MENDSKIN</span>
-    </div>
+    <div class="shell footer-main"><a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>mend<span class="wordmark-accent">skin</span></span></a><p>AI tools used: Claude assisted with page planning, site design, and development.</p></div>
   </footer>
 </body>
 </html>
