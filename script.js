@@ -16,23 +16,59 @@ if (navToggle && nav) {
   });
 }
 
-const revealItems = document.querySelectorAll("[data-reveal]");
+const procedureVideos = Array.from(document.querySelectorAll(".procedure-card video"));
+const procedurePlaybackStatus = document.querySelector("[data-procedure-status]");
 
-if (revealItems.length) {
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (procedureVideos.length) {
+  let activeVideoIndex = 0;
+  let playbackMuted = true;
 
-  if (reduceMotion || !("IntersectionObserver" in window)) {
-    revealItems.forEach((item) => item.classList.add("is-visible"));
-  } else {
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
+  const playProcedureVideo = (index) => {
+    const video = procedureVideos[index];
+    if (!video) return;
+
+    activeVideoIndex = index;
+    video.muted = playbackMuted;
+
+    const playback = video.play();
+    if (playback) {
+      playback.catch(() => {
+        if (procedurePlaybackStatus) {
+          procedurePlaybackStatus.textContent = "Autoplay was blocked by your browser. Press play to start the process.";
+          procedurePlaybackStatus.hidden = false;
         }
       });
-    }, { threshold: 0.14 });
+    }
+  };
 
-    revealItems.forEach((item) => revealObserver.observe(item));
+  procedureVideos.forEach((video, index) => {
+    video.muted = true;
+
+    video.addEventListener("play", () => {
+      activeVideoIndex = index;
+      procedureVideos.forEach((otherVideo) => {
+        if (otherVideo !== video) otherVideo.pause();
+      });
+      if (procedurePlaybackStatus) procedurePlaybackStatus.hidden = true;
+    });
+
+    video.addEventListener("volumechange", () => {
+      playbackMuted = video.muted;
+    });
+
+    video.addEventListener("ended", () => {
+      if (index === activeVideoIndex && index + 1 < procedureVideos.length) {
+        playProcedureVideo(index + 1);
+      }
+    });
+  });
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (procedurePlaybackStatus) {
+      procedurePlaybackStatus.textContent = "Autoplay is off because reduced motion is enabled. Press play to start the process.";
+      procedurePlaybackStatus.hidden = false;
+    }
+  } else {
+    playProcedureVideo(0);
   }
 }
