@@ -21,20 +21,20 @@ const procedurePlaybackStatus = document.querySelector("[data-procedure-status]"
 
 if (procedureVideos.length) {
   let activeVideoIndex = 0;
-  let playbackMuted = true;
 
   const playProcedureVideo = (index) => {
     const video = procedureVideos[index];
     if (!video) return;
 
     activeVideoIndex = index;
-    video.muted = playbackMuted;
+    video.muted = false;
+    video.volume = 1;
 
     const playback = video.play();
     if (playback) {
       playback.catch(() => {
         if (procedurePlaybackStatus) {
-          procedurePlaybackStatus.textContent = "Autoplay was blocked by your browser. Press play to start the process.";
+          procedurePlaybackStatus.textContent = "Press play on the next clip to continue the process.";
           procedurePlaybackStatus.hidden = false;
         }
       });
@@ -42,7 +42,8 @@ if (procedureVideos.length) {
   };
 
   procedureVideos.forEach((video, index) => {
-    video.muted = true;
+    video.muted = false;
+    video.volume = 1;
 
     video.addEventListener("play", () => {
       activeVideoIndex = index;
@@ -52,10 +53,6 @@ if (procedureVideos.length) {
       if (procedurePlaybackStatus) procedurePlaybackStatus.hidden = true;
     });
 
-    video.addEventListener("volumechange", () => {
-      playbackMuted = video.muted;
-    });
-
     video.addEventListener("ended", () => {
       if (index === activeVideoIndex && index + 1 < procedureVideos.length) {
         playProcedureVideo(index + 1);
@@ -63,12 +60,68 @@ if (procedureVideos.length) {
     });
   });
 
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    if (procedurePlaybackStatus) {
-      procedurePlaybackStatus.textContent = "Autoplay is off because reduced motion is enabled. Press play to start the process.";
-      procedurePlaybackStatus.hidden = false;
+}
+
+const businessSequenceVideos = [
+  document.querySelector("[data-business-sequence-first]"),
+  document.querySelector("[data-robotics-first]"),
+  document.querySelector("[data-robotics-second]"),
+].filter(Boolean);
+const businessSequenceStatus = document.querySelector("[data-business-sequence-status]");
+
+if (businessSequenceVideos.length === 3) {
+  let activeBusinessVideoIndex = 0;
+
+  const playBusinessVideo = (index) => {
+    const video = businessSequenceVideos[index];
+    if (!video) return;
+
+    activeBusinessVideoIndex = index;
+    video.muted = false;
+    video.volume = 1;
+    const playback = video.play();
+
+    if (playback) {
+      playback.catch(() => {
+        if (businessSequenceStatus) {
+          businessSequenceStatus.textContent = "Press play on the next clip to continue the video sequence.";
+          businessSequenceStatus.hidden = false;
+        }
+      });
     }
-  } else {
-    playProcedureVideo(0);
-  }
+  };
+
+  businessSequenceVideos.forEach((video, index) => {
+    video.muted = false;
+    video.volume = 1;
+
+    video.addEventListener("play", () => {
+      activeBusinessVideoIndex = index;
+      businessSequenceVideos.forEach((otherVideo) => {
+        if (otherVideo !== video) otherVideo.pause();
+      });
+      if (businessSequenceStatus) businessSequenceStatus.hidden = true;
+    });
+
+    video.addEventListener("ended", () => {
+      const nextIndex = index + 1;
+      if (index !== activeBusinessVideoIndex || nextIndex >= businessSequenceVideos.length) return;
+
+      const nextVideo = businessSequenceVideos[nextIndex];
+      nextVideo.closest(".video-card").scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+        block: "center",
+      });
+
+      if (nextIndex === 1) {
+        if (businessSequenceStatus) {
+          businessSequenceStatus.textContent = "Press play on the E-skin robotics clip to continue; the final clip will play after it.";
+          businessSequenceStatus.hidden = false;
+        }
+        return;
+      }
+
+      playBusinessVideo(nextIndex);
+    });
+  });
 }

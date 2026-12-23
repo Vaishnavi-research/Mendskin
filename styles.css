@@ -380,7 +380,10 @@ h1 em, h2 em { color: var(--teal); font-family: var(--serif); font-weight: 400; 
 
 .business-hero .hero-photo img, .business-hero .hero-photo video { height: 420px; }
 .value-section { background: var(--white); }
-.self-healing-demo { max-width: 860px; margin: 0 auto; }
+.business-sequence-status { max-width: 860px; margin: 0 auto 14px; color: var(--ink-soft); font-size: 12px; }
+.robotics-demo-sequence { display: grid; max-width: 860px; gap: 18px; margin: 0 auto; }
+.robotics-demo-video { width: 100%; }
+.robotics-demo-video video { max-height: 484px; object-fit: contain; }
 
 .users-section { background: var(--paper); }
 .user-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
